@@ -15,9 +15,6 @@ function DetteForm() {
     description: "",
     raison: ""
   });
-  const [fullnäme,setFullNäme] = useState('');
-  const [emäil,setEmäil]= useState('');
-  
 
 
   const dispatch = useDispatch();
